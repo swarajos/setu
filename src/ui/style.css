@@ -1,0 +1,70 @@
+@font-face {
+  font-family: "SetuCustom";
+  src: url("file:///home/thecaptaan/Documents/swaraj/setu/assets/fonts/custom-font.ttf");
+}
+
+* {
+  font-family: "SetuCustom", sans-serif;
+  -gtk-font-smoothing: antialiased;
+}
+
+/* Sidebar Styles */
+.sidebar-container {
+  background-color: #1e1e2e;
+  border-right: 1px solid #313244;
+}
+
+label {
+  color: #cdd6f4;
+}
+
+/* Address Bar Styling */
+entry {
+  border-radius: 8px;
+  background-color: #313244;
+  color: #cdd6f4;
+  padding: 8px;
+  border: 1px solid #45475a;
+}
+
+entry:focus {
+  border-color: #89b4fa;
+  box-shadow: 0 0 0 2px rgba(137, 180, 250, 0.3);
+}
+
+/* Button Styling */
+button {
+  border-radius: 6px;
+  padding: 4px 8px;
+  background-color: #313244;
+  border: 1px solid #45475a;
+  color: #cdd6f4;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background-color: #45475a;
+}
+
+button:active {
+  background-color: #585b70;
+}
+
+/* Tab List Styling */
+list {
+  background-color: transparent;
+}
+
+row {
+  border-radius: 6px;
+  padding: 4px;
+  margin: 2px 0;
+}
+
+row:hover {
+  background-color: #313244;
+}
+
+row:selected {
+  background-color: #45475a;
+}
